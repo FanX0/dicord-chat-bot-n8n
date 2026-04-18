@@ -1,6 +1,4 @@
-// Run this ONCE to register the /ask slash command with Discord
-// Usage: node register-command.js
-
+require('dotenv').config();
 const fetch = require("node-fetch");
 
 const DISCORD_TOKEN = process.env.DISCORD_TOKEN;
